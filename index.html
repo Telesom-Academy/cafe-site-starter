@@ -1,21 +1,40 @@
 <!DOCTYPE html>
-<!-- TODO: add the page language to the html element -->
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- TODO: add the viewport meta tag -->
-  <!-- TODO: add a page title, e.g. "Hiil Café | Home" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiil Café | Home</title>
+  <meta name="description" content="Hiil Café, a coffee shop in Hargeisa: menu, opening hours and contact details.">
 </head>
 <body>
-  <!-- TODO: header with the café name and a nav linking to index.html, menu.html and contact.html -->
+  <header>
+    <p class="logo"><a href="index.html">Hiil Café</a></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- TODO: main content
-       - one h1
-       - a short welcome paragraph
-       - the café photo: images/cafe.svg (write a useful alt text)
-       - opening hours, using <time> elements
-  -->
+  <main>
+    <h1>Welcome to Hiil Café</h1>
+    <p>Fresh coffee, spiced shaah and warm sambuusa in the heart of Hargeisa. Come in, sit down and stay a while.</p>
+    <img src="images/cafe.svg" alt="The Hiil Café counter, with a coffee cup on the bar and the menu board behind it" width="800" height="450">
 
-  <!-- TODO: footer with the address and phone number -->
+    <h2>Opening hours</h2>
+    <ul>
+      <li>Saturday to Thursday: <time datetime="07:00">07:00</time> to <time datetime="21:00">21:00</time></li>
+      <li>Friday: <time datetime="14:00">14:00</time> to <time datetime="21:00">21:00</time></li>
+    </ul>
+
+    <p><a href="menu.html">See our menu</a></p>
+  </main>
+
+  <footer>
+    <address>Road 1, near Liberty Park, Hargeisa · <a href="tel:+252630000000">+252 63 000 0000</a></address>
+    <p><small>&copy; 2027 Hiil Café</small></p>
+  </footer>
 </body>
 </html>

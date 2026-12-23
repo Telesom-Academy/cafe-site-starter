@@ -1,18 +1,55 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- TODO: same head setup as index.html, with title "Hiil Café | Menu" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiil Café | Menu</title>
+  <meta name="description" content="Hiil Café, a coffee shop in Hargeisa: menu, opening hours and contact details.">
 </head>
 <body>
-  <!-- TODO: the same header and nav as index.html -->
+  <header>
+    <p class="logo"><a href="index.html">Hiil Café</a></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- TODO: main content
-       - h1 "Menu"
-       - the menu from the README, grouped by category (Coffee, Tea, Food)
-       - use a table with a caption and th cells, or lists under h2 headings
-  -->
+  <main>
+    <h1>Menu</h1>
+    <p>All prices are in US dollars.</p>
 
-  <!-- TODO: the same footer as index.html -->
+    <table>
+      <caption>Hiil Café menu</caption>
+      <thead>
+        <tr><th scope="col">Item</th><th scope="col">Price (USD)</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="2">Coffee</th></tr>
+        <tr><td>Espresso</td><td>1.50</td></tr>
+        <tr><td>Cappuccino</td><td>2.50</td></tr>
+        <tr><td>Somali spiced coffee</td><td>2.00</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="2">Tea</th></tr>
+        <tr><td>Shaah (spiced tea)</td><td>1.00</td></tr>
+        <tr><td>Mint tea</td><td>1.00</td></tr>
+      </tbody>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="2">Food</th></tr>
+        <tr><td>Sambuusa (3 pieces)</td><td>1.50</td></tr>
+        <tr><td>Canjeero with honey</td><td>2.00</td></tr>
+        <tr><td>Chicken wrap</td><td>4.00</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <address>Road 1, near Liberty Park, Hargeisa · <a href="tel:+252630000000">+252 63 000 0000</a></address>
+    <p><small>&copy; 2027 Hiil Café</small></p>
+  </footer>
 </body>
 </html>

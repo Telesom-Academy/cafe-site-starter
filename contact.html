@@ -1,21 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- TODO: same head setup, with title "Hiil Café | Contact" -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiil Café | Contact</title>
+  <meta name="description" content="Hiil Café, a coffee shop in Hargeisa: menu, opening hours and contact details.">
 </head>
 <body>
-  <!-- TODO: the same header and nav -->
+  <header>
+    <p class="logo"><a href="index.html">Hiil Café</a></p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- TODO: main content
-       - h1 "Contact us"
-       - address (use the <address> element) and phone (a tel: link)
-       - a form with name, email and message fields
-         every field needs a <label> connected with for/id
-         name and email are required; email uses type="email"
-       - a submit button
-  -->
+  <main>
+    <h1>Contact us</h1>
 
-  <!-- TODO: the same footer -->
+    <h2>Visit or call</h2>
+    <address>
+      Road 1, near Liberty Park, Hargeisa<br>
+      Phone: <a href="tel:+252630000000">+252 63 000 0000</a>
+    </address>
+
+    <h2>Send us a message</h2>
+    <form action="#" method="post">
+      <p>
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name" autocomplete="name" required>
+      </p>
+      <p>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </p>
+      <p>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="5"></textarea>
+      </p>
+      <p><button type="submit">Send message</button></p>
+    </form>
+  </main>
+
+  <footer>
+    <address>Road 1, near Liberty Park, Hargeisa · <a href="tel:+252630000000">+252 63 000 0000</a></address>
+    <p><small>&copy; 2027 Hiil Café</small></p>
+  </footer>
 </body>
 </html>
